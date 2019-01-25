@@ -26,3 +26,6 @@
 12. Quando digita o nome de um jogo que tem uma plataforma, trazer o nome e a imagem do jogo (zeplin)
 13. PRs da sprint 02 de teste instrumentados
 14. PRs da sprint 01 pendente, verificar se ainda faz sentido
+
+# Fotos 
+![](C:\Users\yara.taciane.d.paula\Documents\Projects\Tentacle\Review e Retro - Sprint 02)
