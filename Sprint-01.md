@@ -1,13 +1,26 @@
-### Planning 
+# Planning 
+**Data de realização:  17 de dezembro de 2018**
+
+### Participantes
+* Maerbison
+* Diogo
+* Malkes
+* Daivid
+* Diego
+* Leticia
+* Alex
+* Trevisan 
+* Bruno
+
+### META - O QUE FOI PLANEJADO NA SPRINT
+* Módulo de login (8)
+* Módulo de cadastro de usuários (13)
+* Refresh Token (negociado com o PO para ser replanejado)  (21)
+
+# Review 
 **Data de realização:  02 de janeiro de 2019**
 
-META - O QUE FOI PLANEJADO NA SPRINT
-
-
-**Data de realização:  02 de janeiro de 2019**
-
-# Participantes
-
+### Participantes
 * Maerbison
 * Diogo
 * Malkes
@@ -20,7 +33,11 @@ META - O QUE FOI PLANEJADO NA SPRINT
 * Thiago 
 * Bruno
 
-# Pontos levantados
+### INCREMENTO - O QUE FOI PRONTO NA SPRINT
+* Módulo de login (8)
+* Módulo de cadastro de usuários (13)
+
+### Pontos levantados e incluidos no Backlog do Produto 
 * Scroll na tela de Login (Quando o teclado sobe aperta o título)
 * Usuário e senha errado = Null
 * Imagem de fundo
@@ -29,19 +46,27 @@ META - O QUE FOI PLANEJADO NA SPRINT
 * Limpar cidade mudar estado
 * Colocar fonte 5.
 
-### Retrospectiva 
+### Construção da DoD e DoR 
+
+DoD 
+
+* Testes Instrumentados e Unitários 
+* Disponibilizar o APK para os PO´s e Q&A 
+* Passar por pelo menos uma pessoa code review  e ter realizado as correções.  
+
+DoR
+
+* Ter pelo menos a definição de contrato
+* Wireframe de Baixa 
+
+# Retrospectiva 
+
+Primeira Sprint, aprendizado é o fator mais importante. 
+Definition of Done foi realizada apenas na review, assim como a Definition of ready. 
 
 
 
-## Débitos Técnicos/Pendências Time 
- 
-_Foi realizada reunião de refinamento, onde foi necessário aguardar um melhor detalhamento por partes dos PO´s sobre o fluxo da Telas do Cadastro de Jogos, principal business value da Sprint. Logo, o time se sentiu mais confortável em se comprometer com a entrega das estórias, assim a ação tomada foi:_
 
-_Definir slack de aproximadamente 3 dias para eliminação de débito técnico proveniente da ausência de DoD na sprint anterior e aguardar as definições do fluxo e desenho da tela de cadastro de jogos._
-
-_Além disso, havia o choque de horário entre Sprint Planning do Time Tentacle e Planning do Time Via Varejo no qual os PO´s estão envolvidos. Logo, a mudança do dia da planning do Tentacle também foi sugerida para as Quintas-feiras, para evitar o choque de horário e garantir a participação de todos._
-
-_Diante deste cenário, fica na responsabilidade do SM garantir antes da planning seguinte, todos os PO´s estejam alinhados e preparados quanto ao Backlog do produto, respeitando ainda a definição de ready_
 
 
 
