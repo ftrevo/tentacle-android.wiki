@@ -1,4 +1,4 @@
-
+Planning
 ### Refinamento 
  
 _Foi realizada reunião de refinamento, onde foi necessário aguardar um melhor detalhamento por partes dos PO´s sobre o fluxo da Telas do Cadastro de Jogos, principal business value da Sprint. Logo, o time se sentiu mais confortável em se comprometer com a entrega das estórias, assim a ação tomada foi:_
