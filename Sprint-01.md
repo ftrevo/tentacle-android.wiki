@@ -1,3 +1,9 @@
+### Planning 
+**Data de realização:  02 de janeiro de 2019**
+
+META - O QUE FOI PLANEJADO NA SPRINT
+
+
 **Data de realização:  02 de janeiro de 2019**
 
 # Participantes
@@ -13,20 +19,6 @@
 * Trevisan 
 * Thiago 
 * Bruno
-
-# Pontos levantados
-**Data de realização:  24 de janeiro de 2019**
-
-# Participantes
-
-* Maerbison
-* Diogo
-* Malkes
-* Daivid
-* Yara
-* Diego
-* Leticia
-* Alex
 
 # Pontos levantados
 * Scroll na tela de Login (Quando o teclado sobe aperta o título)
