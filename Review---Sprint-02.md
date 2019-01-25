@@ -1,4 +1,4 @@
-# **Data de realização:  24 de janeiro de 2019**
+**Data de realização:  24 de janeiro de 2019**
 
 # Participantes
 
@@ -27,5 +27,11 @@
 13. PRs da sprint 02 de teste instrumentados
 14. PRs da sprint 01 pendente, verificar se ainda faz sentido
 
-## 
+## Débitos Técnicos - (à analisar) 
+* Paginação 
+* Testes Instrumentados 
+* Flow do Git (Criar linhas : Master e Q&A) 
+* Definir padrão de nomenclarura de Branch 
+* Definir padrão de numeração de release 
+
 
