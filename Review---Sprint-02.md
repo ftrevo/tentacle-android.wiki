@@ -31,7 +31,7 @@
 * Paginação 
 * Testes Instrumentados 
 * Flow do Git (Criar linhas : Master e Q&A) 
-* Definir padrão de nomenclarura de Branch 
+* Definir padrão de nomenclatura de Branch 
 * Definir padrão de numeração de release 
 
 
