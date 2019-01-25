@@ -37,6 +37,9 @@
 * Limpar cidade mudar estado
 * Colocar fonte 5.
 
+### Retrospectiva 
+
+
 
 ## Débitos Técnicos/Pendências Time 
  
