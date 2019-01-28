@@ -14,8 +14,8 @@
 
 ### META - O QUE FOI PLANEJADO NA SPRINT
 
-* Biblioteca: Listagem de todas as midias disponíveis cadastradas (21) 
 * Home: Listagem dos ultimos 10 jogos cadastrados (8) 
+* Biblioteca: Listagem de todas as midias disponíveis cadastradas (21) 
 * Bugs: Levantados na Review Sprint 02 
 
 
