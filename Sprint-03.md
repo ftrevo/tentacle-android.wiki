@@ -18,9 +18,23 @@
 * Home: Listagem dos ultimos 10 jogos cadastrados (8) 
 * Bugs: Levantados na Review Sprint 02 
 
-* Paginação: Melhoria de Componente (8) - Estimado mais não priorizado na Sprint 03, sejá feito caso o time conclua os ítens do Sprint Backlog antes do final da Sprint.  
 
-Definições do time : 
+## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻
+
+* Testes Instrumentados - Task ma lista de itens Levantados na Review Sprint 02 
+* Flow do Git - Ficou acordado o seguinte fluxo **[ Develop -> Homolog -> Master ]**
+* Definir padrão de nomenclatura de Branch - Ficou acordado o padrão **<código do git>_<estória>**  
+
+* Definir padrão de numeração de release
+   Sugestão de aplicação Versão **XX.XX.XXX**
+
+    Da direita pra esquerda:  
+
+   * 1ª Correção de erros
+   * 2º Melhorias ou evoluções
+   * 3º Funções de grande importância que o programa recebeu desde o lançamento 
+
+* Paginação: Melhoria de Componente (8) - Estimado mais não priorizado na Sprint 03, sejá feito caso o time conclua os ítens do Sprint Backlog antes do final da Sprint.  
 
 
 
