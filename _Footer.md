@@ -1,9 +1,0 @@
-Team Scrum 
-* Alex
-* Diogo
-* Malkes 
-* Daivid 
-* Diego 
-* Letícia
-* Yara 
-* Trevisan 
