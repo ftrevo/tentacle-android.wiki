@@ -84,12 +84,13 @@ Todas as estórias estavam paradas na coluna de **Waiting Test** visto que a APk
 
 
 ### AÇÕES DE MELHORIA DEFINIDAS NA SPRINT ANTERIOR (SPRINT 01)
-Mais detalhes nas estórias - PO´s -- OK 
-Realizar daily no horário - Time Dev  -- OK 
-Definir a arquitetura com mais detalhes - Time Dev -- OK
-Melhorar a colaboração (Time Dev., PO, SM) - Time Scrum  -- Em andamento
-Práticas de team building (todos devem se sentir confortáveis no time) - SM´s-- Em andamento 
-Melhorar a comunicação entre todo o time Scrum - Time Scrum  -- -- Em andamento
+
+* Mais detalhes nas estórias - PO´s -   👍 (OK)
+* Realizar daily no horário - Time Dev - 👍 (OK)
+* Definir a arquitetura com mais detalhes - Time Dev - 👍 (OK)
+* Melhorar a colaboração (Time Dev., PO, SM) - Time Scrum  - 👀 (Em construção) 
+* Práticas de team building (todos devem se sentir confortáveis no time) - SM´s- 👀 (Em construção) 
+* Melhorar a comunicação entre todo o time Scrum - Time Scrum  - 👀 (Em construção) 
 
 
 **DINÂMICA**: FFF : Funcionou, Funcionou mais ou menos, Não Funcionou 
