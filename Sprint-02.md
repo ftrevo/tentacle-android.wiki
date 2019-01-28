@@ -1,4 +1,4 @@
-#  Refinamento 
+#  Refinamento  🕵️‍♂️
 *Data de Realização : 07 de janeiro de 2019* 
 
 ### Participantes
@@ -18,7 +18,7 @@ Foi realizada reunião de refinamento, onde foi necessário aguardar um melhor d
     Definir um slack de aproximadamente 3 dias para eliminação de débito técnico proveniente da ausência de DoD na sprint anterior e aguardar as definições do fluxo e desenho da tela de cadastro de jogos. Além disso, havia o choque de horário entre a Sprint Planning do Time Tentacle e a Planning do Time Via Varejo no qual os PO´s estão envolvidos. Logo, a mudança do dia da planning do Tentacle também foi sugerida para as Quintas-feiras, para evitar o choque de horário e garantir a participação de todos.
 Diante deste cenário, ficou na responsabilidade do SM garantir antes da planning seguinte que todos os PO´s estejam alinhados e preparados quanto ao Backlog do produto, respeitando ainda a definição de ready definida durante a sprint review anterior juntamente com a DoD. 
 
-# Planning
+# Planning 🔮
 *Data de realização:  10 de janeiro de 2019*
 
 ###  Participantes
@@ -34,7 +34,7 @@ Diante deste cenário, ficou na responsabilidade do SM garantir antes da plannin
 * Meus Jogos (13) 
 * Cadastro de Jogos (21)
 
-# Review 
+# Review 🎁
 *Data de realização:  24 de janeiro de 2019*
 
 ### Participantes
@@ -68,7 +68,7 @@ Todas as estórias estavam paradas na coluna de **Waiting Test** visto que a APk
 14. PRs da sprint 01 pendente, verificar se ainda faz sentido
 
 
-# Retrospectiva 
+# Retrospectiva 🙂😐🙁
 
 *Data de realização:  24 de janeiro de 2019*
 
@@ -88,9 +88,9 @@ Todas as estórias estavam paradas na coluna de **Waiting Test** visto que a APk
 * Mais detalhes nas estórias - PO´s -   👍 (OK)
 * Realizar daily no horário - Time Dev - 👍 (OK)
 * Definir a arquitetura com mais detalhes - Time Dev - 👍 (OK)
-* Melhorar a colaboração (Time Dev., PO, SM) - Time Scrum  - 👀 (Em construção) 
-* Práticas de team building (todos devem se sentir confortáveis no time) - SM´s- 👀 (Em construção) 
-* Melhorar a comunicação entre todo o time Scrum - Time Scrum  - 👀 (Em construção) 
+* Melhorar a colaboração (Time Dev., PO, SM) - Time Scrum  -  ✍(Em construção) 
+* Práticas de team building (todos devem se sentir confortáveis no time) - SM´s- ✍ (Em construção) 
+* Melhorar a comunicação entre todo o time Scrum - Time Scrum  - ✍ (Em construção) 
 
 
 **DINÂMICA**: FFF : Funcionou, Funcionou mais ou menos, Não Funcionou 
@@ -125,7 +125,7 @@ NÃO FUNCIONOU
 3. Rodar mais Sprints com o Kudo- box, desta vez com maior entendimento do time - Time Scrum
 4. Rodar mais Sprints com o Lego : Como você se sentiu durante a Sprint, desta vez com maior entendimento do time - Time Scrum
 
-# Slack 
+# Slack 🛠
 *Data de realização:  25 de janeiro de 2019*
 
 Devido a ausência de um membro do Time Scrum, por motivo de força maior, a Planning para Sprint seguinte foi replanejada para 28/01/2019 para que os PO´S pudessem redefinir a estratégia da próxima Sprint. Logo, o time atuou nos itens levantados na Review e na conclusão das tarefas não concluídas da Sprint 02 durante esta dia.  
@@ -134,7 +134,7 @@ Devido a ausência de um membro do Time Scrum, por motivo de força maior, a Pla
 
 0   X	55
 
-# Outros Eventos/Ações 
+# Outros Eventos/Ações 🐱‍🚀
 * Tech Talk sobre Testes Unitários e Instrumentados com o time de Q&A (Marina e Jéssica) - 11/01/2019
 * Tech Talk sobre Code Review e Boas Práticas com o time de Q&A (Alex) - 15/01/2019
 * Kudo Box
@@ -142,23 +142,7 @@ Devido a ausência de um membro do Time Scrum, por motivo de força maior, a Pla
 * Alinhamento técnico entre o time - 25/01/2018 (Navigation, Conf. Testes Unitários e Conf. Testes Instrumentados)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Débitos Técnicos - (à analisar) 
+## Débitos Técnicos - (à analisar) 👨‍💻
 * Paginação 
 * Testes Instrumentados 
 * Flow do Git (Criar linhas : Master e Q&A) 
