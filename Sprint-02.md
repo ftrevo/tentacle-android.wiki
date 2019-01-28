@@ -3,7 +3,7 @@
 
 ### Participantes
 
-* Maerbison
+* Maherbson
 * Diogo
 * Malkes
 * Daivid
