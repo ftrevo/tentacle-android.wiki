@@ -15,7 +15,7 @@
 ### META - O QUE FOI PLANEJADO NA SPRINT
 * Módulo de login (8)
 * Módulo de cadastro de usuários (13)
-* Refresh Token (negociado com o PO para ser replanejado)  (21)
+* Refresh Token (Repriorizado pelos PO´s)  (21)
 
 # Review 
 *Data de realização:  02 de janeiro de 2019*
