@@ -1,4 +1,4 @@
-# Planning 
+# Planning 🔮
 *Data de realização:  17 de dezembro de 2018*
 
 ### Participantes
@@ -17,7 +17,7 @@
 * Módulo de cadastro de usuários (13)
 * Refresh Token (Repriorizado pelos PO´s)  (21)
 
-# Review 
+# Review 🎁
 *Data de realização:  02 de janeiro de 2019*
 
 ### Participantes
@@ -59,7 +59,7 @@ DoR
 * Ter pelo menos a definição de contrato
 * Wireframe de Baixa 
 
-# Retrospectiva 
+# Retrospectiva 🙂😐🙁
 
 *Data de realização:  02 de janeiro de 2019*
 
@@ -99,7 +99,7 @@ SENTI FALTA
 * Falta de Layout 
 * De sentir falta da Designer
 
-### AÇÕES DE MELHORIA PARA PRÓXIMA SPRINT
+### AÇÕES DE MELHORIA PARA PRÓXIMA SPRINT 
 
 1. Mais detalhes nas estórias    -   PO´s
 2. Realizar daily no horário     -   Time Dev
