@@ -38,8 +38,8 @@
 * Paginação: Melhoria de Componente (8) - Estimado mais não priorizado na Sprint 03, sejá feito caso o time conclua os ítens do Sprint Backlog antes do final da Sprint.  
 
 ### Ações : 
-* Criar nova coluna no board para a atividade de teste por feature  (Test to Release)
-* Esclarecer o fluxo das telas 
+* Criar nova coluna no board para a atividade de teste por feature  (Test to Release)👁‍🗨 
+* Esclarecer o fluxo das telas ✔
 
 
 
