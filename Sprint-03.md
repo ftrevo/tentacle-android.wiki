@@ -23,7 +23,7 @@
 
 * Testes Instrumentados - Task na lista de itens levantados na Review - Sprint 02 
 * Flow do Git - Ficou acordado o seguinte fluxo **[ Develop -> Homolog -> Master ]**
-* Definir padrão de nomenclatura de Branch - Ficou acordado o padrão **<código do git>_<estória>**  
+* Definir padrão de nomenclatura de Branch - Ficou acordado o padrão:  **<código do git> _ US _ <estória>** / **<código do git> _ TASK _ <descrição>**  
 
 * Definir padrão de numeração de release : 
   
