@@ -41,5 +41,15 @@
 * Criar nova coluna no board para a atividade de teste por feature  (Test to Release)👁‍🗨 
 * Esclarecer o fluxo das telas ✔
 
+## Reunião com Q&A : Como ficou acordado o Fluxo de Testes do App? 
+*Data de realização:  04 de fevereiro de 2019*
+
+1️⃣ Durante o refinamento ou reunião de planning o Q&A levanta alguns possíveis cenários de testes que ficarão documentados na estória;
+
+2️⃣ Durante a Sprint mantém - se a construção de testes unitários e intrumentados conforme definido na DoD e observando os cenários pontuados na estória;
+
+3️⃣ Uma vez concluída a estória, deverá ser gerada uma build para teste de Aceite/Exploratório a ser realizado pelo Q&A ou PO.
+
+
 
 
