@@ -44,13 +44,13 @@
 ## Reunião com Q&A : Como ficou acordado o Fluxo de Testes do App? 
 *Data de realização:  04 de fevereiro de 2019*
 
-1️⃣ Durante o refinamento ou reunião de planning o Q&A levanta alguns possíveis cenários de testes que ficarão documentados na estória em **Critérios de Aceitação**.
+1️⃣ Durante o refinamento ou reunião de planning o Q&A levanta alguns possíveis cenários de teste que ficarão documentados na estória em **Critérios de Aceitação**.
 
 2️⃣ Durante a Sprint mantém - se a construção de testes unitários e intrumentados conforme definido na DoD e observando os cenários pontuados na estória;
 
 3️⃣ Uma vez concluída a estória, deverá ser gerada uma build para teste de Aceite/Exploratório a ser realizado pelo Q&A ou PO.
 
-4️⃣ No board, atentar para o fluxo de sentido único das atividades: 
+4️⃣ No board, atentar para o fluxo de sentido único das atividades ➡: 
 * **Product Backlog** : Todas as Estórias do Produto à serem desenvolvidas e mantidas pelos PO´S
 * **Sprint Backlog** : Estórias assumidas pelo time como compromisso de entrega no final da Sprint
 * **In Progress** : Tarefas em desenvolvimento  
