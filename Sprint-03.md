@@ -50,6 +50,17 @@
 
 3️⃣ Uma vez concluída a estória, deverá ser gerada uma build para teste de Aceite/Exploratório a ser realizado pelo Q&A ou PO.
 
+4️⃣ No board, atentar para o fluxo de sentido único das atividades: 
+* **Product Backlog** : Todas as Estórias do Produto à serem desenvolvidas e mantidas pelos PO´S
+* **Sprint Backlog** : Estórias assumidas pelo time como compromisso de entrega no final da Sprint
+* **In Progress** : Tarefas em desenvolvimento  
+* **Waiting Code Review** : PR enviado para revisão de código aguardando feedback 
+* **In Code Review** : PR em revisão de código ou correção segundo indicação de comentário (Utilizar Reviewed e Fixed)
+* **Ready to Build** : Tarefas concluídas com **merge na Develop realizado** 
+* **Waiting Test** : Build gerada com as tarefas commitadas na develop 
+* **In Test** : Testes exploratórios sem realizados na Tarefa/Estória 
+* **Ready to Release** : Testes aprovados e Tarefa/Estória pronta para relase e commitados na homolog. 
+* **Released**: Tarefas/Estórias na linha Master e versão liberada
 
 
 
