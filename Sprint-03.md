@@ -44,7 +44,7 @@
 ## Reunião com Q&A : Como ficou acordado o Fluxo de Testes do App? 
 *Data de realização:  04 de fevereiro de 2019*
 
-1️⃣ Durante o refinamento ou reunião de planning o Q&A levanta alguns possíveis cenários de testes que ficarão documentados na estória;
+1️⃣ Durante o refinamento ou reunião de planning o Q&A levanta alguns possíveis cenários de testes que ficarão documentados na estória em **Critérios de Aceitação**.
 
 2️⃣ Durante a Sprint mantém - se a construção de testes unitários e intrumentados conforme definido na DoD e observando os cenários pontuados na estória;
 
