@@ -36,11 +36,11 @@
 
 * Paginação: Melhoria de Componente (8) - Estimado mais não priorizado na Sprint 03, sejá feito caso o time conclua os ítens do Sprint Backlog antes do final da Sprint.  
 
-* Definição de Pipeline de Front 
 
 ### Ações : 
 * Criar nova coluna no board para a atividade de teste por feature  (Test to Release)👁‍🗨 
 * Esclarecer o fluxo das telas ✔
+* Definição de Pipeline de Front 
 
 ## Reunião com Q&A : Como ficou acordado o Fluxo de Testes do App? 
 *Data de realização:  04 de fevereiro de 2019*
