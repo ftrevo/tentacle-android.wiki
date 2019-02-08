@@ -64,4 +64,100 @@
 * **Released**: Tarefas/Estórias na linha Master e versão liberada
 
 
+### INCREMENTO - O QUE FOI PRONTO NA SPRINT
+  
+
+### Pontos levantados e incluidos no Backlog do Produto 
+1. Na adição de um jogo, e 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8.
+9. 
+10. 
+11. 
+12. 
+13. 
+14. 
+
+# Retrospectiva 🙂😐🙁
+
+*Data de realização:  08 de fevereiro de 2019*
+
+### Participantes
+* Maerbison
+* Diogo
+* Malkes
+* Daivid
+* Yara
+* Diego
+* Leticia
+* Alex
+* Felipe Trevian 
+* Yasmim 
+
+
+### AÇÕES DE MELHORIA DEFINIDAS NA SPRINT ANTERIOR (SPRINT 02)
+
+* Melhorar o fluxo para garantir a entrega de valor mais cedo - Time Scrum 👍
+* Melhorar escrita de testes (Instr.s e Unitários) com base no conhecimento adquirido na sprint anterior - Time Dev.👍 
+* Rodar mais Sprints com o Kudo- box, desta vez com maior entendimento do time - Time Scrum 👍
+* Rodar mais Sprints com o Lego : Como você se sentiu durante a Sprint, desta vez com maior entendimento do time - Time Scrum 👍
+
+
+## **DINÂMICA**: Celebration Grid
+
+### Erros
+**Sucesso**
+* TimeBox 
+
+**Falha**
+* Foco durante reuniões 
+
+### Experimentos (Aprendizado)
+
+**Sucesso**
+* Discurssão técnica sobre a Tela de Biblioteca
+* Divisão de branchs 
+* Escrita de testes (Instr.s e Unitários)
+* Estratégia de divisão das estórias com sentido de fluxo único. 
+
+**Falha**
+
+* Libs de Paginação 
+
+### Práticas 
+
+**Sucesso**
+* kanban com fluxo estabelecido 
+* PO revisar as estórias com ajuda da SM 
+* Maior participação da Designer na daily
+* Doces na Retrô 
+* Dinâmica do Moving Motivator 
+* Dinâmica dos Legos
+* Kudo Box
+* Gravação do vídeo sobre o projeto 
+
+**Falha**
+* Quebra da estória de biblioteca
+
+### AÇÕES DE MELHORIA PARA PRÓXIMA SPRINT
+
+1. Melhorar a quebra e entendimento de estórias (Utilizar o gráfico de Complexidade e Incerteza)
+2. Na planning ou refinamento, pontuar cenários de testes 
+3. Questionar mais sobre a usabilidade do produto 
+
+
+### PONTOS RESOLVIDOS x PONTOS PLANEJADOS
+
+8  X	29
+
+## Débitos Técnicos - (à analisar) 👨‍💻
+* Logout
+* Testes para a tela de Filtro 
+* Tratar o caso de bloqueio de porta do GitHub
+
 
