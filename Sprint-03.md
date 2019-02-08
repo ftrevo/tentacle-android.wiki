@@ -66,6 +66,21 @@
 
 ### INCREMENTO - O QUE FOI PRONTO NA SPRINT
   
+# Reveiw 🎁
+
+*Data de realização:  08 de fevereiro de 2019*
+
+### Participantes
+* Maerbison
+* Diogo
+* Malkes
+* Daivid
+* Yara
+* Diego
+* Leticia
+* Alex
+* Felipe Trevian 
+* Yasmim 
 
 ### Pontos levantados e incluidos no Backlog do Produto 
 1. Mensagem para add jogo está com ilustração cortada quando o teclado sobe #163
@@ -95,12 +110,10 @@
 * Malkes
 * Daivid
 * Yara
-* Diego
 * Leticia
 * Alex
 * Felipe Trevian 
-* Yasmim 
-
+ 
 
 ### AÇÕES DE MELHORIA DEFINIDAS NA SPRINT ANTERIOR (SPRINT 02)
 
