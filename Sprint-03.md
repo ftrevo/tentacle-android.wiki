@@ -68,20 +68,22 @@
   
 
 ### Pontos levantados e incluidos no Backlog do Produto 
-1. Na adição de um jogo, e 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8.
-9. 
-10. 
-11. 
-12. 
-13. 
-14. 
+1. Mensagem para add jogo está com ilustração cortada quando o teclado sobe #163
+2. Tela não scrolla com o tamanho do título adicionado #162
+3. Na adição de um jogo, e ao deixar o app em background, não mantém o estado #159
+4. Filtro local sem paginação #160
+5. Logout #161
+6. Caracteres especiais #150
+7. Abrir search quando clicar label #151
+8. Ancora do float action button #152
+9. Cache (melhoria) #154
+10. Mínimo de caracteres autocomplete #153
+11. Filtro por default com todas plataformas #149
+12. Feedback e-mail de erro #148
+13. BG c/ alfa 0.1 #155
+14. Ícone não está proporcional ao tamanho do texto (?) #156
+15. Área de toque da seta na tela de biblioteca #157
+16. Não carregar a aba novamente se a mesma já estiver selecionada na Home (Bottombar) #158
 
 # Retrospectiva 🙂😐🙁
 
