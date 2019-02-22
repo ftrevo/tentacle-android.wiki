@@ -34,16 +34,22 @@
 16. Não carregar a aba novamente se a mesma já estiver selecionada na Home (Bottombar) #158
 
 ### Ações : 
-* Início da coleta de métricas de eficiência de fluxo 
-* Início de utilização framework para reuniões 
-* Cont. Definição de Pipeline de Front 
-* Definição de regras básicas do time em reuniões
-* Melhorar a quebra e entendimento de estórias (Utilizado o gráfico de Complexidade e Incerteza)
-*** Na planning ou refinamento, pontuar cenários de testes **
-* Questionar mais sobre a usabilidade do produto 
-*** Tratar o caso de bloqueio de porta do GitHub**
+* Início da coleta de métricas de eficiência de fluxo  ✔
+* Início de utilização framework para reuniões ✔
+* Cont. Definição de Pipeline de Front 🛠
+* Definição de regras básicas do time em reuniões  ✔
+* Melhorar a quebra e entendimento de estórias (Utilizado o gráfico de Complexidade e Incerteza) 
+* Na planning ou refinamento, pontuar cenários de testes   ✔
+* Questionar mais sobre a usabilidade do produto ✔
+* Tratar o caso de bloqueio de porta do GitHub 🛠   
 
 ### INCREMENTO - O QUE FOI PRONTO NA SPRINT
+* 🦑 Meus jogos - Sistema de empréstimo (Dono) #165  - 8 pontos ✔
+* 🐱‍👓 Logout #161 - 3 pontos ✔  
+* 👨‍🔧 Filtro da Biblioteca #164 - 13 pontos ✔
+* 👨‍🚀 Reservar Jogo : Realizar empréstimo do jogo #60 - 8 pontos ✔
+* 🛠 Lista de Bugs - Review Sprint 03  ✔
+
   
 # Reveiw 🎁 (PLANEJADA) 
 *Data de realização:  22 de fevereiro de 2019*
