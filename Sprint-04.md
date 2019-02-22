@@ -62,7 +62,7 @@
 * Yara
 * Felipe Trevisan
 
-Metra da Sprint : Atingida 🎯
+### Metra da Sprint : Atingida 🎯
 
 ### Pontos levantados e incluidos no Backlog do Produto 
 1. Confirmar onde deve ficar o loading da tela de registrar usuário. #253
