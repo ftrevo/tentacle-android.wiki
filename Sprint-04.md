@@ -45,19 +45,67 @@
 
 ### INCREMENTO - O QUE FOI PRONTO NA SPRINT
   
-# Reveiw 🎁 (PLANEJADA)
+# Reveiw 🎁 (PLANEJADA) 
 *Data de realização:  22 de fevereiro de 2019*
 
+###  Participantes
+
+* Maherbson
+* Leonardo Malkes
+* Daivid
+* Yara
+* Felipe Trevisan
+
+Metra da Sprint : Atingida 🎯
+
+### Pontos levantados e incluidos no Backlog do Produto 
+1. Confirmar onde deve ficar o loading da tela de registrar usuário. #253
+2. Filtro de biblioteca, não está limpando efetivamente #254
+3. Barra no filtro está com cor diferente #255
+4. Reservar jogo na navegação entre os jogos está mantendo o índice ( nome do dono do jogo) #256
 
 # Retrospectiva 🙂😐🙁 (PLANEJADA)
 *Data de realização:  22 de fevereiro de 2019*
 
+###  Participantes
+* Maherbson
+* Leonardo Malkes
+* Daivid
+* Yara
+* Felipe Trevisan
 
 ### PONTOS RESOLVIDOS x PONTOS PLANEJADOS
 
-???   X	32
+32  X	32 🏆
+
+### AÇÕES DE MELHORIA SPRINT ANTERIOR
+
+1. Melhorar a quebra e entendimento de estórias (Utilizar o gráfico de Complexidade e Incerteza) ✔
+2. Na planning ou refinamento, pontuar cenários de testes ✔
+3. Questionar mais sobre a usabilidade do produto ✔
+4. Tratar o caso de bloqueio de porta do GitHub 🛠
 
 
+## **DINÂMICA**: Timeline 
 
+😊**Manter**
+* Comprometimento do time 
+* Dinâmicas 
+* Pair programing/comunicação - code review 
+* Acompanhamento do Roadmap 
+* Colaboração do time no desenvolvimento das tarefas (um puxa a tarefa do outro) 
+* Respeito as regras da reunião 
 
+🙂**Melhorar** 
+* Processo de code review
+* Barulho no local de trabalho 
+* Compromisso em fazer a daily 
+* Atualização do quadro de tarefas
+
+### AÇÕES DE MELHORIA PLANEJADAS 
+1. Repensar o processo de code review 
+2. Compromisso em fazer a daily 
+3. Atualização do quadro de tarefas durante a daily 
+4. Conversar com Thiago sobre barulho 
+5. Definir caso do bloqueio de porta no GITHUB
 
