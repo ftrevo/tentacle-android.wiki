@@ -30,11 +30,12 @@ Novo integrante no time : Ricardo Barbosa (back-end)
 * Barra no filtro está com cor diferente #255
 
 ### Ações : 
-1. Repensar o processo de code review ✔
-1. Compromisso em fazer a daily
-1. Atualização do quadro de tarefas durante a daily
-1. Conversar com Thiago sobre barulho
-1. Definir caso do bloqueio de porta no GITHUB
+1. Repensar o processo de code review ✔ 
+   link: https://ts.accenture.com/sites/Tentacle/Shared%20Documents/General/Code%20Review%20Process%20-%20Tentacle.jpg
+2. Compromisso em fazer a daily
+3. Atualização do quadro de tarefas durante a daily
+4. Conversar com Thiago sobre barulho
+5. Definir caso do bloqueio de porta no GITHUB
   
 # Reveiw 🎁 (PLANEJADA) 
 *Data de realização:  08 de março de 2019* 
