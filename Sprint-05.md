@@ -10,9 +10,13 @@
 * Yara Souza
 * Letícia
 * Felipe Trevisan 
-* Ricardo Barbosa
+* Ricardo Barbosa 
 
-### META - O QUE FOI PLANEJADO NA SPRINT - 47 PONTOS
+## Novidade⚡: 
+Novo integrante no time : Ricardo Barbosa (back-end) 
+### Dinâmica: Personal Maps 🎞
+  
+## META 🎯 - O QUE FOI PLANEJADO NA SPRINT ? - 47 PONTOS
 * 🐱‍💻 Cadastro do Jogo Externo - Listar jogos que não estão na nossa base #35 - 13 pontos 
 * 👨‍🔧 Paginação: Melhoria de Componente #81  - 8 pontos 
 * 🧙‍♂️ Detalhes do jogo - Componente #267 - 8 pontos 
@@ -26,16 +30,14 @@
 * Barra no filtro está com cor diferente #255
 
 ### Ações : 
-1. Repensar o processo de code review
+1. Repensar o processo de code review ✔
 1. Compromisso em fazer a daily
 1. Atualização do quadro de tarefas durante a daily
 1. Conversar com Thiago sobre barulho
 1. Definir caso do bloqueio de porta no GITHUB
-
   
 # Reveiw 🎁 (PLANEJADA) 
 *Data de realização:  08 de março de 2019* 
-
 
 # Retrospectiva 🙂😐🙁 (PLANEJADA)
 *Data de realização: 08 de março de 2019* 
