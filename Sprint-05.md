@@ -20,7 +20,7 @@
 * 🐙 Home - Detalhes do Jogo #263 - 5 pontos 
 
 
-## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻 **[🛠 Lista de Bugs - Review Sprint 03] **
+## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻 
 * Reservar jogo na navegação entre os jogos está mantendo o índice ( nome do dono do jogo) #256
 * Filtro de biblioteca, não está limpando efetivamente #254
 * Barra no filtro está com cor diferente #255
@@ -32,30 +32,14 @@
 1. Conversar com Thiago sobre barulho
 1. Definir caso do bloqueio de porta no GITHUB
 
-### INCREMENTO - O QUE FOI PRONTO NA SPRINT
-
   
 # Reveiw 🎁 (PLANEJADA) 
-*Data de realização:  08 de março de 2019 
-
-###  Participantes
-
-### Metra da Sprint : 
-
-### Pontos levantados e incluidos no Backlog do Produto 
+*Data de realização:  08 de março de 2019* 
 
 
 # Retrospectiva 🙂😐🙁 (PLANEJADA)
-*Data de realização:* 08 de março de 2019 
+*Data de realização: 08 de março de 2019* 
 
-###  Participantes
 
-### PONTOS RESOLVIDOS x PONTOS PLANEJADOS
-
-### AÇÕES DE MELHORIA SPRINT ANTERIOR
-
-## **DINÂMICA**: 
-
-### AÇÕES DE MELHORIA PLANEJADAS 
 
 
