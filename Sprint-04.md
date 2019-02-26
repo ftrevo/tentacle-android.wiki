@@ -51,7 +51,7 @@
 * 🛠 Lista de Bugs - Review Sprint 03  ✔
 
   
-# Reveiw 🎁 (PLANEJADA) 
+# Reveiw 🎁 
 *Data de realização:  22 de fevereiro de 2019*
 
 ###  Participantes
@@ -70,7 +70,7 @@
 3. Barra no filtro está com cor diferente #255
 4. Reservar jogo na navegação entre os jogos está mantendo o índice ( nome do dono do jogo) #256
 
-# Retrospectiva 🙂😐🙁 (PLANEJADA)
+# Retrospectiva 🙂😐🙁 
 *Data de realização:  22 de fevereiro de 2019*
 
 ###  Participantes
