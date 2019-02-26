@@ -20,18 +20,18 @@
 * 🛠 Lista de Bugs - Review Sprint 03  
 
 ## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻 **[🛠 Lista de Bugs - Review Sprint 03] **
-2. Tela não scrolla com o tamanho do título adicionado #162
-3. Na adição de um jogo, e ao deixar o app em background, não mantém o estado #159
-4. Filtro local sem paginação #160
-6. Caracteres especiais #150
-7. Abrir search quando clicar label #151
-8. Ancora do float action button #152
-10. Mínimo de caracteres autocomplete #153
-12. Feedback e-mail de erro #148
-13. BG c/ alfa 0.1 #155
-14. Ícone não está proporcional ao tamanho do texto (?) #156
-15. Área de toque da seta na tela de biblioteca #157
-16. Não carregar a aba novamente se a mesma já estiver selecionada na Home (Bottombar) #158
+2. Tela não scrolla com o tamanho do título adicionado #162 - ✔
+3. Na adição de um jogo, e ao deixar o app em background, não mantém o estado #159 - ✔
+4. Filtro local sem paginação #160 - ✔
+6. Caracteres especiais #150 - ✔
+7. Abrir search quando clicar label #151 - ✔
+8. Ancora do float action button #152 - ✔
+10. Mínimo de caracteres autocomplete #153 - ✔
+12. Feedback e-mail de erro #148 - Não reproduzido ✖
+13. BG c/ alfa 0.1 #155 - ✔
+14. Ícone não está proporcional ao tamanho do texto (?) #156 - ✔
+15. Área de toque da seta na tela de biblioteca #157 - ✔
+16. Não carregar a aba novamente se a mesma já estiver selecionada na Home (Bottombar) #158 - ✔
 
 ### Ações : 
 * Início da coleta de métricas de eficiência de fluxo  ✔
