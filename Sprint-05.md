@@ -33,7 +33,7 @@ Novo integrante no time : Ricardo Barbosa (back-end)
 ### Ações : 
 1. Repensar o processo de code review ✔ 
 
-   Link: https://ts.accenture.com/sites/Tentacle/Shared%20Documents/General/Code%20Review%20Process%20-%20Tentacle.jpg
+   Link Microsoft Teams: https://ts.accenture.com/sites/Tentacle/Shared%20Documents/General/Code%20Review%20Process%20-%20Tentacle.jpg
 2. Compromisso em fazer a daily
 3. Atualização do quadro de tarefas durante a daily
 4. Conversar com Thiago sobre barulho
