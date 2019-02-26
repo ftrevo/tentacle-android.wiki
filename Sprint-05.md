@@ -37,7 +37,9 @@ Novo integrante no time : Ricardo Barbosa (back-end)
 2. Compromisso em fazer a daily
 3. Atualização do quadro de tarefas durante a daily
 4. Conversar com Thiago sobre barulho
-5. Definir caso do bloqueio de porta no GITHUB
+5. Definir caso do bloqueio de porta no GITHUB 
+
+   Link Jenkins: http://10.73.21.199:8080/view/TENTACLE_FRONT/
   
 # Reveiw 🎁 (PLANEJADA) 
 *Data de realização:  08 de março de 2019* 
