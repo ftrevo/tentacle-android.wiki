@@ -15,7 +15,7 @@
 
 ## Novidade⚡: 
 Novo integrante no time : Ricardo Barbosa (back-end) 
-### Dinâmica: Personal Maps 🎞
+### Dinâmica: Personal Maps 🙎‍♀️🙍‍♂️🤹‍♂️🙆‍♂️
   
 ## META 🎯 - O QUE FOI PLANEJADO NA SPRINT ? - 47 PONTOS
 * 🐱‍💻 Cadastro do Jogo Externo - Listar jogos que não estão na nossa base #35 - 13 pontos 
