@@ -13,7 +13,7 @@
 * Raissa 
 * Ricardo Barbosa 
 
-## Novidade⚡: 
+## Novidade⚡ 
 Novo integrante no time : Ricardo Barbosa (back-end) 
 ### Dinâmica: Personal Maps 🙎‍♀️🙍‍♂️🤹‍♂️🙆‍♂️
   
