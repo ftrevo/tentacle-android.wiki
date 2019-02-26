@@ -10,6 +10,7 @@
 * Yara Souza
 * Letícia
 * Felipe Trevisan 
+* Raissa 
 * Ricardo Barbosa 
 
 ## Novidade⚡: 
