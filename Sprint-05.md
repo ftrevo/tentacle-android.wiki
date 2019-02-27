@@ -40,6 +40,16 @@ Novo integrante no time : Ricardo Barbosa (back-end)
 5. Definir caso do bloqueio de porta no GITHUB 
 
    Link Jenkins: http://10.73.21.199:8080/view/TENTACLE_FRONT/
+
+6. Planilha de Métricas - Sprint 05 🕵️‍♂️
+
+   Link : https://teams.microsoft.com/_#/xlsx/viewer/teams/https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle~2FShared%20Documents~2FGeneral~2FSprint%2005%20-%20M%C3%A9tricas%20-%20Tentacle.xlsx?threadId=19%3A9a0d379cc6bd40e7a0c3c80c8ba1e5e3%40thread.skype&baseUrl=https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle&fileId=ABC70031-7474-4820-9423-B14A8CB72FB7&ctx=files&viewerAction=view
+
+7. Roadmap Produto Atualizado 🦑
+
+   Link:
+https://teams.microsoft.com/_#/xlsx/viewer/teams/https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle~2FShared%20Documents~2FGeneral~2FRoadmap%20-%20Tentacle.xlsx?threadId=19%3A9a0d379cc6bd40e7a0c3c80c8ba1e5e3%40thread.skype&baseUrl=https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle&fileId=9AA9B411-83EE-4C2E-B7D4-1D3752B669F6&ctx=files&viewerAction=view
+
   
 # Reveiw 🎁 (PLANEJADA) 
 *Data de realização:  08 de março de 2019* 
