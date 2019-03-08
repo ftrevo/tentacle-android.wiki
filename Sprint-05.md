@@ -1,18 +1,6 @@
 # Planning 🔮
 *Data de realização:  25 de fevereiro de 2019*
 
-###  Participantes
-
-* Maherbson
-* Diogo
-* Leonardo Malkes
-* Daivid
-* Yara Souza
-* Letícia
-* Felipe Trevisan 
-* Raissa 
-* Ricardo Barbosa 
-
 ## Novidade⚡ 
 Novo integrante no time : Ricardo Barbosa (back-end) 
 ### Dinâmica: Personal Maps 🙎‍♀️🙍‍♂️🤹‍♂️🙆‍♂️
@@ -58,5 +46,15 @@ https://teams.microsoft.com/_#/xlsx/viewer/teams/https%3A~2F~2Fts.accenture.com~
 *Data de realização: 08 de março de 2019* 
 
 
+###  Participantes
 
+* Maherbson
+* Diogo
+* Leonardo Malkes
+* Daivid
+* Yara Souza
+* Letícia
+* Felipe Trevisan 
+* Raissa 
+* Ricardo Barbosa 
 
