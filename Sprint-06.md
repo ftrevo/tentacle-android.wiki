@@ -45,8 +45,8 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
 
 ### Ações de Melhoria 🛠 : 
 
-1. Criar lista com oportunidades de melhoria - Time Dev :
-Àrea criada:  https://github.com/ftrevo/tentacle-android/wiki/Oportunidades-de-Melhoria
+1. Criar lista com oportunidades de melhoria - Time Dev
+    ✌ Àrea criada: https://github.com/ftrevo/tentacle-android/wiki/Oportunidades-de-Melhoria
 2. Iniciar a geração de builds da homolog - Time Dev
 3. Melhorar o nome da APK - Time Dev
 4. Gerar chaves - Time Dev
