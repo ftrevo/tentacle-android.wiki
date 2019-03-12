@@ -52,7 +52,7 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
 4. Gerar chaves - Time Dev
 5. Melhorar o versionamento - Time Dev
 6. Corrigir os testes unitários para usar a pipeline de front - Time Dev
-7. Estudar o uso do Sonar - DevOps
+7. Estudar o uso do SonarQube- DevOps
 8. Verificar como foi feita a escrita de release notes no projeto anterior - SM
 9. Criar ambiente de testes - Back-end
 10. Reunião para rever o flow do git - Time Dev
