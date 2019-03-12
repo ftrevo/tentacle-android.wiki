@@ -99,7 +99,7 @@ Dinâmica : Os Três Porquinhos
 * Fluxo de tarefas 
 * Dinâminas 
 
-Ações de Melhorias para a Próxima Sprint 
+🛠**Ações de Melhorias para a Próxima Sprint **
 1. Criar lista com oportunidades de melhoria - Time Dev 
 2. Iniciar a geração de builds da homolog  - Time Dev 
 3. Melhorar o nome da APK - Time Dev 
