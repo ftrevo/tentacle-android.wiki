@@ -21,7 +21,7 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
   
 ## META 🎯 - O QUE FOI PLANEJADO NA SPRINT ? - 60 PONTOS
 
-* 🧚‍♂️ Sistema de empréstimo  #206 - 8 pontos
+* 🧚‍♂️ Sistema de empréstimo  #260 - 8 pontos
 * 🤸‍♀️ Sistema de Empréstimo - Regra de status da solicitação (Lista Minhas Reservas) #266 - 3 pontos 
 * 🔮 Home #360 - 5 pontos 
 * 👨‍🚀 Biblioteca - Detalhe do Jogo #264 - 13 pontos 
