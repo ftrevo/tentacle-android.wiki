@@ -21,44 +21,46 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
   
 ## META 🎯 - O QUE FOI PLANEJADO NA SPRINT ? - 60 PONTOS
 
-🧚‍♂️ Sistema de empréstimo  #206 - 8 pontos
-🤸‍♀️ Sistema de Empréstimo - Regra de status da solicitação (Lista Minhas Reservas) #266 - 3 pontos 
-🔮 Home #360 - 5 pontos 
-👨‍🚀 Biblioteca - Detalhe do Jogo #264 - 13 pontos 
-🤹‍♂️ Meus Jogos - Excluir um Jogo da lista de Meus Jogos #265 - 5 pontos 
-🕵️‍♂️ Esqueceu a senha #269 - 8 pontos 
-🚴‍♀️ Menu #257 - 5 pontos 
-🦑 Perfil #382 - 5 pontos 
-🤳 Menu Foto User #386 - 8 pontos 
+* 🧚‍♂️ Sistema de empréstimo  #206 - 8 pontos
+* 🤸‍♀️ Sistema de Empréstimo - Regra de status da solicitação (Lista Minhas Reservas) #266 - 3 pontos 
+* 🔮 Home #360 - 5 pontos 
+* 👨‍🚀 Biblioteca - Detalhe do Jogo #264 - 13 pontos 
+* 🤹‍♂️ Meus Jogos - Excluir um Jogo da lista de Meus Jogos #265 - 5 pontos 
+* 🕵️‍♂️ Esqueceu a senha #269 - 8 pontos 
+* 🚴‍♀️ Menu #257 - 5 pontos 
+* 🦑 Perfil #382 - 5 pontos 
+* 🤳 Menu Foto User #386 - 8 pontos 
 
 ## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻 
-1.Biblioteca - detalhe do jogo : ao trocar a plataforma, limpar o ID selecionado #389
-2.Verificar no dialog o valor do Enum que deve ser passado como nome de plataforma #352
-3.Bug na tela minhas reservas (lista) #351
-4.Clicar em Plants vs Monsters - Dados vazios #354
-5.Cor dos botões de AlertDialog para roxo #350
-6.Paginação com filtro continua paginando mesmo depois de terminado #349
-7.Ao escolher o jogo, mudar o título da toolbar para cadastrar jogo #353
-8.Tela cadastrar jogo, alinhar estrela + ano #355
-9.Mensagem ao cadastrar 1º jogo #338
 
-### Ações : 
-1.Criar lista com oportunidades de melhoria - Time Dev
-2.Iniciar a geração de builds da homolog - Time Dev
-3.Melhorar o nome da APK - Time Dev
-4.Gerar chaves - Time Dev
-5.Melhorar o versionamento - Time Dev
-6.Corrigir os testes unitários para usar a pipeline de front - Time Dev
-7.Estudar o uso do Sonar - DevOps
-8.Verificar como foi feita a escrita de release notes no projeto anterior - SM
-9.Criar ambiente de testes - Back-end
-10.Reunião para rever o flow do git - Time Dev
-11.Detalhar melhor as regras com link do swaggger na estória - PO/bAck-end
-12.Evitar a ausência na Daily - Time Scrum
-13.Back-end deve estar presente nas dailys - Back-end
-14.Utilizar reactions no slack para confirmar leitura - Time Scrum
-15.Conversar mais com Designer para melhor entendimento do fluxo
-16.Verificar alguma possibilidade de deixar mais claro o fluxo do app
+1. Biblioteca - detalhe do jogo : ao trocar a plataforma, limpar o ID selecionado #389
+2. Verificar no dialog o valor do Enum que deve ser passado como nome de plataforma #352
+3. Bug na tela minhas reservas (lista) #351
+4. Clicar em Plants vs Monsters - Dados vazios #354
+5. Cor dos botões de AlertDialog para roxo #350
+6. Paginação com filtro continua paginando mesmo depois de terminado #349
+7. Ao escolher o jogo, mudar o título da toolbar para cadastrar jogo #353
+8. Tela cadastrar jogo, alinhar estrela + ano #355
+8. Mensagem ao cadastrar 1º jogo #338
+
+🛠 ### Ações : 
+
+1. Criar lista com oportunidades de melhoria - Time Dev
+2. Iniciar a geração de builds da homolog - Time Dev
+3. Melhorar o nome da APK - Time Dev
+4. Gerar chaves - Time Dev
+5. Melhorar o versionamento - Time Dev
+6. Corrigir os testes unitários para usar a pipeline de front - Time Dev
+7. Estudar o uso do Sonar - DevOps
+8. Verificar como foi feita a escrita de release notes no projeto anterior - SM
+9. Criar ambiente de testes - Back-end
+10. Reunião para rever o flow do git - Time Dev
+11. Detalhar melhor as regras com link do swaggger na estória - PO/bAck-end
+12. Evitar a ausência na Daily - Time Scrum
+13. Back-end deve estar presente nas dailys - Back-end
+14. Utilizar reactions no slack para confirmar leitura - Time Scrum
+15. Conversar mais com Designer para melhor entendimento do fluxo
+16. Verificar alguma possibilidade de deixar mais claro o fluxo do app
   
 # Review 🎁 (PLANEJADA) 
 *Data de realização:  22 de março de 2019* 
