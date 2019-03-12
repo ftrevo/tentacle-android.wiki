@@ -87,7 +87,7 @@ Dinâmica : Os Três Porquinhos
 * Utilizar mais o apoio de Devops 
 * Pipeline de PR não poder ser utilizada ainda - Testes quebrando 
 
-**Casa de Mandeira**
+**Casa de Madeira**
 * Escrita de Testes (Unitários e Instrumentados)
 * Comunicação 
 * Flow do Git 
