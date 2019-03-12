@@ -16,7 +16,7 @@
 
 🦑 Documento que conta um pouco sobre o projeto e o time Tentacle:  
 
-https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle~2FShared%20Documents~2FGeneral~2FTentacle%20-%20Projeto%20vs02.pdf?threadId=19%3A9a0d379cc6bd40e7a0c3c80c8ba1e5e3%40thread.skype&baseUrl=https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle&fileId=5F2AADC6-18BF-460B-8F5A-0F4BD542E365&ctx=files&viewerAction=view
+https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle~2FShared%20Documents~2FGeneral~2FTentacle%20-%20Projeto%20vs03.pdf?threadId=19%3A9a0d379cc6bd40e7a0c3c80c8ba1e5e3%40thread.skype&baseUrl=https%3A~2F~2Fts.accenture.com~2Fsites~2FTentacle&fileId=BC5B5DB4-76F1-4D42-B450-DCC889E238A4&ctx=files&viewerAction=view
 
   
 ## META 🎯 - O QUE FOI PLANEJADO NA SPRINT ? - 60 PONTOS
