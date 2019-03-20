@@ -55,13 +55,13 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
 7. Estudar o uso do SonarQube- DevOps
 8. Verificar como foi feita a escrita de release notes no projeto anterior - SM ✔  https://github.com/ftrevo/tentacle-android/releases/tag/HML_2019_03_11_V1.0.5
 9. Criar ambiente de testes - Back-end
-10. Reunião para rever o flow do git - Time Dev
+10. Reunião para rever o flow do git - Time Dev ✂
 11. Detalhar melhor as regras com link do swaggger na estória - PO/bAck-end
-12. Evitar a ausência na Daily - Time Scrum
-13. Back-end deve estar presente nas dailys - Back-end
-14. Utilizar reactions no slack para confirmar leitura - Time Scrum
-15. Conversar mais com Designer para melhor entendimento do fluxo
-16. Verificar alguma possibilidade de deixar mais claro o fluxo do app
+12. Evitar a ausência na Daily - Time Scrum 🎯
+13. Back-end deve estar presente nas dailys - Back-end 🎯
+14. Utilizar reactions no slack para confirmar leitura - Time Scrum 🎯
+15. Conversar mais com Designer para melhor entendimento do fluxo 🎯
+16. Verificar alguma possibilidade de deixar mais claro o fluxo do app ✔
   
 # Review 🎁 (PLANEJADA) 
 *Data de realização:  22 de março de 2019* 
