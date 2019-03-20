@@ -54,9 +54,9 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
 6. Corrigir os testes unitários para usar a pipeline de front - Time Dev
 7. Estudar o uso do SonarQube- DevOps
 8. Verificar como foi feita a escrita de release notes no projeto anterior - SM ✔  https://github.com/ftrevo/tentacle-android/releases/tag/HML_2019_03_11_V1.0.5
-9. Criar ambiente de testes - Back-end
+9. Criar ambiente de testes - Back-end ❓ (É necessidade?) 
 10. Reunião para rever o flow do git - Time Dev ✂
-11. Detalhar melhor as regras com link do swaggger na estória - PO/bAck-end
+11. Detalhar melhor as regras com link do swaggger na estória - PO/bAck-end 🎯
 12. Evitar a ausência na Daily - Time Scrum 🎯
 13. Back-end deve estar presente nas dailys - Back-end 🎯
 14. Utilizar reactions no slack para confirmar leitura - Time Scrum 🎯
