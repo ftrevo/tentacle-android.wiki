@@ -6,10 +6,11 @@
 * Maherbson
 * Diogo
 * Leonardo Malkes
-* Daivid
+* Daivid Leal 
 * Yara Souza
-* Raissa
+* Raissa Brizeno
 * Felipe Trevisan 
+* Letícia Guedes 
 
 
 ## Novidade⚡ 
