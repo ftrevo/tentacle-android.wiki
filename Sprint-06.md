@@ -31,7 +31,7 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
 * 🦑 Perfil #382 - 5 pontos 
 * 🤳 Menu Foto User #386 - 8 pontos 
 
-+ New : 
+**+ New** : 
 * 👨‍🚀 Push notifications #403 - 8 pontos 
 
 ## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻 
@@ -100,8 +100,27 @@ Pontos levantados e incluidos no Backlog do Produto
 * Corrigir os testes unitários para a pipeline de front #502
 
 # Retrospectiva 🙂😐🙁 (PLANEJADA)
-*Data de realização: 22 de março de 2019* 
+*Data de realização:  22 de março de 2019* 
 
+* Participantes 
+* Maherbson 
+* Leonardo Malkes 
+* Daivid 
+* Yara 
+* Felipe Trevisan
+* Letícia 
+* Raissa
+* Diego 
+* Alex
+
+**Dinâmica**: Críticos de Cinema
+
+🎯 Ações a próxima Sprint:
+* Montar uma matriz de horários do time
+* Qualquer dúvida no caso de ausência deve ser tratada por Slack, Mensagem e/ou Telefone 
+* Caso alguma tarefa fique faltando conclusão, o nome da branch deve ser deixado no slack, junto com um detalhamento para o time. 
+
+**Objetivo:**  Melhorar a comunicação do Time 
 
 
 
