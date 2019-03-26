@@ -1,4 +1,3 @@
-
 # Planning 🔮
 *Data de realização:  25 de março de 2019*
 
@@ -13,6 +12,7 @@
 * Felipe Trevisan 
 * Letícia Guedes 
 
+🌤 **Acompanhamento**: https://teams.microsoft.com/l/file/19114765-5EB6-4835-AB8A-447EB2C857FC?tenantId=e0793d39-0939-496d-b129-198edd916feb&fileType=xlsx&objectUrl=https%3A%2F%2Fts.accenture.com%2Fsites%2FTentacle%2FShared%20Documents%2FGeneral%2FSprint%2007%20-%20M%C3%A9tricas%20-%20Tentacle.xlsx&baseUrl=https%3A%2F%2Fts.accenture.com%2Fsites%2FTentacle&serviceName=teams&threadId=19:9a0d379cc6bd40e7a0c3c80c8ba1e5e3@thread.skype&groupId=c8cf8f90-4de1-4f80-a43c-68d58148112b
 
 ## Novidade⚡ 
 No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s 
