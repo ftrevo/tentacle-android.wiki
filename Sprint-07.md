@@ -37,12 +37,12 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 
 ### Ações de Melhoria 🛠 : 
 
-**[release]**
+**[Release]**
 1. Melhorar o nome da APK - Time Dev 
 2. Gerar chaves - Time Dev 
 3. Melhorar o versionamento - Time Dev 
 
-**[time/comunicação]**
+**[Time/Comunicação]**
 4. **Evitar a ausência na Daily** - Time Scrum 
 5. **Back-end deve estar presente nas dailys** - Back-end 
 6. **Utilizar reactions no slack para confirmar leitura** - Time Scrum 
