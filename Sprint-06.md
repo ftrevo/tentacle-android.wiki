@@ -31,17 +31,20 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
 * 🦑 Perfil #382 - 5 pontos 
 * 🤳 Menu Foto User #386 - 8 pontos 
 
++ New : 
+* 👨‍🚀 Push notifications #403 - 8 pontos 
+
 ## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻 
 
-1. Biblioteca - detalhe do jogo : ao trocar a plataforma, limpar o ID selecionado #389
-2. Verificar no dialog o valor do Enum que deve ser passado como nome de plataforma #352
-3. Bug na tela minhas reservas (lista) #351
-4. Clicar em Plants vs Monsters - Dados vazios #354
-5. Cor dos botões de AlertDialog para roxo #350
-6. Paginação com filtro continua paginando mesmo depois de terminado #349
-7. Ao escolher o jogo, mudar o título da toolbar para cadastrar jogo #353
-8. Tela cadastrar jogo, alinhar estrela + ano #355
-8. Mensagem ao cadastrar 1º jogo #338
+1. Biblioteca - detalhe do jogo : ao trocar a plataforma, limpar o ID selecionado #389 ✔
+2. Verificar no dialog o valor do Enum que deve ser passado como nome de plataforma #352 ✔
+3. Bug na tela minhas reservas (lista) #351 ✔
+4. Clicar em Plants vs Monsters - Dados vazios #354 ✂ (closed) 
+5. Cor dos botões de AlertDialog para roxo #350 ✔
+6. Paginação com filtro continua paginando mesmo depois de terminado #349 ✔
+7. Ao escolher o jogo, mudar o título da toolbar para cadastrar jogo #353 ✔
+8. Tela cadastrar jogo, alinhar estrela + ano #355 ✔
+8. Mensagem ao cadastrar 1º jogo #338 ✔
 
 ### Ações de Melhoria 🛠 : 
 
@@ -66,6 +69,35 @@ https://teams.microsoft.com/_#/pdf/viewer/teams/https%3A~2F~2Fts.accenture.com~2
 # Review 🎁 (PLANEJADA) 
 *Data de realização:  22 de março de 2019* 
 
+* Participantes 
+* Maherbson 
+* Leonardo Malkes 
+* Daivid 
+* Yara 
+* Felipe Trevisan
+* Letícia 
+* Raissa
+* Diego 
+* Alex
+
+Metra da Sprint : Atingida 🎯
+
+* 🧚‍♂️ Sistema de empréstimo  #260 - 8 pontos ✔
+* 🤸‍♀️ Sistema de Empréstimo - Regra de status da solicitação (Lista Minhas Reservas) #266 - 3 pontos ✔
+* 🔮 Home #360 - 5 pontos ✔
+* 👨‍🚀 Biblioteca - Detalhe do Jogo #264 - 13 pontos ✔
+* 🤹‍♂️ Meus Jogos - Excluir um Jogo da lista de Meus Jogos #265 - 5 pontos ✔
+* 🕵️‍♂️ Esqueceu a senha #269 - 8 pontos ✔ 
+* 🚴‍♀️ Menu #257 - 5 pontos ✔ 
+* 🦑 Perfil #382 - 5 pontos ✔
+* 🤳 Menu Foto User #386 - 8 pontos ✔
+
+Pontos levantados e incluidos no Backlog do Produto
+* Verificar arquivos que não devem estar no repositório. #526
+* Centralizar ilustração de jogo entregue #524
+* No detalhe da reserva ajustar BG do Tentacle #525
+* Imagem na tela de Biblioteca #523
+* Corrigir os testes unitários para a pipeline de front #502
 
 # Retrospectiva 🙂😐🙁 (PLANEJADA)
 *Data de realização: 22 de março de 2019* 
