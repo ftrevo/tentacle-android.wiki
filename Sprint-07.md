@@ -40,18 +40,18 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 ### Ações de Melhoria 🛠 : 
 
 **[Release]**
-1. Melhorar o nome da APK - Time Dev 
-2. Gerar chaves - Time Dev 
-3. Melhorar o versionamento - Time Dev 
+1. Melhorar o nome da APK - Time Dev ✖
+2. Gerar chaves - Time Dev  ✖
+3. Melhorar o versionamento - Time Dev ✖
 
 **[Time/Comunicação]**
-1. Evitar a ausência na Daily- Time Scrum 
-2. Back-end deve estar presente nas dailys - Back-end 
-3. Utilizar reactions no slack para confirmar leitura- Time Scrum 
-4. Conversar mais com Designer para melhor entendimento do fluxo
-5. Montar uma matriz de horários do time 
-6. Qualquer dúvida no caso de ausência deve ser tratada por Slack, Mensagem e/ou Telefone
-7. Caso alguma tarefa fique faltando conclusão, o nome da branch deve ser deixado no slack, junto com um detalhamento para o time. 
+1. Evitar a ausência na Daily- Time Scrum  ✔
+2. Back-end deve estar presente nas dailys - Back-end  ✔
+3. Utilizar reactions no slack para confirmar leitura- Time Scrum  ✔
+4. Conversar mais com Designer para melhor entendimento do fluxo ✔
+5. Montar uma matriz de horários do time  ✔
+6. Qualquer dúvida no caso de ausência deve ser tratada por Slack, Mensagem e/ou Telefone ✔
+7. Caso alguma tarefa fique faltando conclusão, o nome da branch deve ser deixado no slack, junto com um detalhamento para o time.  ✔
 
 **Objetivo:**  Melhorar a comunicação do Time 
   
