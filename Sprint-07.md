@@ -58,6 +58,14 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 # Review 🎁 (PLANEJADA) 
 *Data de realização: 05 de abril de 2019* 
 
+* Dismiss do dialog da sessão expirada #588
+* Fluxo de reativação da mídia. #589
+* Verificar e padronizar todos os Dialogs #590
+* Verificar espaçamento do fim da tela em Meus Jogos #591
+* Rever mensagem de minhas reservas - Dialog. #592
+* O filtro não está sendo mantido #593
+* Detalhes da Reserva e Minhas Reservas #594
+
 
 # Retrospectiva 🙂😐🙁 (PLANEJADA)
 *Data de realização:  05 de abril de 2019* 
