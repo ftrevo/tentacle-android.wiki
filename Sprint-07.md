@@ -55,7 +55,7 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 
 **Objetivo:**  Melhorar a comunicação do Time 
   
-# Review 🎁 (PLANEJADA) 
+# Review 🎁 
 *Data de realização: 05 de abril de 2019*
 
 ### META ATINGIDA 🎯 - 62 PONTOS 
@@ -70,7 +70,7 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 * Detalhes da Reserva e Minhas Reservas #594
 
 
-# Retrospectiva 🙂😐🙁 (PLANEJADA)
+# Retrospectiva 🙂😐🙁 
 *Data de realização:  05 de abril de 2019* 
 
 ❤ Revisão dos Valores da Concrete! 
