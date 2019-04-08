@@ -34,8 +34,7 @@
 * Recuperar nome da APK e atualizar no Jenkins #604
 * Atualizar Master com MVP #605
 
-🐱‍🚀 Lead Time : 3 dias
-    Size : P
+🐱‍🚀 Lead Time : 3 dias / Size : P
 
 
 
