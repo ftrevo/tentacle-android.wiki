@@ -10,8 +10,11 @@
 * Yara Souza
 * Raissa Brizeno
 
+🚀 A SM do time será alocada em projeto, logo o time vai passar a utilizar um sistema puxada de desenvolvimento. 
   
 ## META : Fechar o ciclo de CI/CD do produto 🎯 
+
+
 * Compressão das imagens para reduzir tamanho do APK #597
 * Verificar e padronizar todos os Dialogs #590
 * Verificar espaçamento do fim da tela em Meus Jogos #591
