@@ -8,6 +8,7 @@
 * Leonardo Malkes
 * Daivid Leal 
 * Yara Souza
+* Rafael 
 * Raissa Brizeno
 
 🚀 A SM do time será alocada em projeto, logo o time vai passar a utilizar um sistema puxado de desenvolvimento. 
