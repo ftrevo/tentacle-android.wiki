@@ -11,7 +11,6 @@
 * Raissa Brizeno
 
 🚀 A SM do time será alocada em projeto, logo o time vai passar a utilizar um sistema puxado de desenvolvimento. 
-🐱‍🚀 Lead Time : 3 dias
   
 ## META : Fechar o ciclo de CI/CD do produto 🎯 
 
@@ -34,7 +33,7 @@
 * Recuperar nome da APK e atualizar no Jenkins #604
 * Atualizar Master com MVP #605
 
-
+🐱‍🚀 Lead Time : 3 dias
 
 
 
