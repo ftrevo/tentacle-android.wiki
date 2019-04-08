@@ -58,7 +58,7 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 # Review 🎁 (PLANEJADA) 
 *Data de realização: 05 de abril de 2019*
 
-## META ATINGIDA 🎯 - 62 PONTOS 
+### META ATINGIDA 🎯 - 62 PONTOS 
 
 ## Débitos Técnicos à serem tratados pelo time NA PRÓXIMA Sprint👨‍💻 
 * Dismiss do dialog da sessão expirada #588
