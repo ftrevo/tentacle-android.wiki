@@ -17,7 +17,7 @@
 ## Novidade⚡ 
 No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s 
   
-## META 🎯 - O QUE FOI PLANEJADO NA SPRINT ? - 62 PONTOS
+## META 🎯 - O QUE FOI PLANEJADO NA SPRINT ? - 62 PONTOS 
 
 * [👨‍🚀 Imagens do usuário #503] - 3 pontos 
 * [🙎‍♀️ Filtro em Minhas Reservas #292] - 8 pontos
@@ -56,8 +56,11 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 **Objetivo:**  Melhorar a comunicação do Time 
   
 # Review 🎁 (PLANEJADA) 
-*Data de realização: 05 de abril de 2019* 
+*Data de realização: 05 de abril de 2019*
 
+## META ATINGIDA 🎯 - 62 PONTOS 
+
+## Débitos Técnicos à serem tratados pelo time NA PRÓXIMA Sprint👨‍💻 
 * Dismiss do dialog da sessão expirada #588
 * Fluxo de reativação da mídia. #589
 * Verificar e padronizar todos os Dialogs #590
@@ -70,7 +73,39 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 # Retrospectiva 🙂😐🙁 (PLANEJADA)
 *Data de realização:  05 de abril de 2019* 
 
+❤ Revisão dos Valores da Concrete! 
 
+🌞 Mais aplicados 
+*   Não erga muros 
+*   Mude sem medo 
 
+Por que? 
+No Tentacle, as relações foram fortalecidas e foi possível observar que a mudança era algo que agregava valor ao produto. 
 
+⛈ Menos aplicados 
+* Mantenha o rítmo 
+* Busque fatos 
 
+Por que? 
+Por se tratar de uma iniciativa interna. 
+
+Dinâmicas : 
+Agradecimento (caixa chocolate) 
+Ideias , Stop , Recycle 
+
+**Ideias**
+* Gamificar 
+* Linkar com PSN, XBoxLive, Steam  
+
+**Stop**
+* Limitar o aplicativa apenas para pessoas da Concrete 
+
+**Recycle**
+* Não esquecer de olhar o Zeplin 
+* O time deve garantir os testes do App 
+* Sempre atualizar as tarefas no quadro quando houver mudança
+* Marcar uma reunião para redefinir a estratégia de testes 
+     * Avaliar alguma ferramenta para testes (Firebase)  
+     * Estudar mais sobre testes 
+     * Fazer uma análise da efetividade dos testes Instrumentados 
+     * Procurar explorar melhor os testes unitários 
