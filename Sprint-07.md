@@ -31,11 +31,11 @@ No dia 01/04/2019 haverá uma apresentação do produto na reunião com os PM´s
 
 
 ## Débitos Técnicos à serem tratados pelo time durante a Sprint👨‍💻 
-* Verificar arquivos que não devem estar no repositório. #526
-* Centralizar ilustração de jogo entregue #524
-* No detalhe da reserva ajustar BG do Tentacle #525
-* Imagem na tela de Biblioteca #523
-* Corrigir os testes unitários para a pipeline de front #502
+* Verificar arquivos que não devem estar no repositório. #526✔
+* Centralizar ilustração de jogo entregue #524✔
+* No detalhe da reserva ajustar BG do Tentacle #525✔
+* Imagem na tela de Biblioteca #523✔
+* Corrigir os testes unitários para a pipeline de front #502✔
 
 ### Ações de Melhoria 🛠 : 
 
