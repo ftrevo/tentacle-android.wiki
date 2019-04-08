@@ -35,6 +35,7 @@
 * Atualizar Master com MVP #605
 
 🐱‍🚀 Lead Time : 3 dias
+    Size : P
 
 
 
